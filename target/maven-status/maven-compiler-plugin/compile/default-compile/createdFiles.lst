@@ -1,0 +1,7 @@
+com\mycompany\dpd\collection\tracking\JakartaRestConfiguration.class
+com\mycompany\dpd\collection\tracking\resources\CollectionResource.class
+com\mycompany\dpd\collection\tracking\resources\HelloResource.class
+com\mycompany\dpd\collection\tracking\resources\JakartaEE10Resource.class
+com\mycompany\dpd\collection\tracking\resources\DTO\CollectionDTO.class
+com\mycompany\dpd\collection\tracking\resources\entity\Collection.class
+com\mycompany\dpd\collection\tracking\resources\service\CollectionService.class
